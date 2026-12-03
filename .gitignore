@@ -1,0 +1,33 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+*.local
+
+# Node / web (futuro código)
+node_modules/
+dist/
+build/
+out/
+coverage/
+.cache/
+.next/
+.turbo
+*.log
+npm-debug.log*
+.env
+.env.*
+
+# Python (si aparece un bake headless)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Trabajo local / respaldos
+*.sbe.json.bak
+public/weights/
+/tmp/
